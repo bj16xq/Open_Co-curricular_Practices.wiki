@@ -22,6 +22,6 @@ Welcome to the wiki for Ben Johnson’s Open Co-Curricular Practices repository!
 1. Use the resource as described above.
 2. Reflect on how it could be improved.
 3. If the resource allows for derivatives (i.e., it does not preclude derivatives, such as with the CC BY-ND), then make any improvements or additions to the resource on a copy of the original file; if the copyright license indicates no derivatives, then communicate your ideas to the author and/or secure permission from them to make such changes.
-4. If you the resource allows derivates, ensure that it is clear whether there are commercial possibilities and whether one must share derivatives with a similar license.
+4. If the resource allows derivatives, ensure that it is clear whether there are commercial possibilities and whether one must share derivatives with a similar license.
 4. Save the new version of the resource for your own purposes.
 5. Openly share the new version in 1 of 2 ways: (i) as a pull request on this GitHub page; or, (ii) on your own repository or platform.
