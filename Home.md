@@ -2,11 +2,11 @@ Welcome to the wiki for Ben Johnson’s Open Co-Curricular Practices repository!
 
 ## About
 
-**What?** This repository features reusable resources for labour endeavours such as union governance and worker representation. The emphasis is on tools for labour unions.
+**What?** This repository features reusable resources for co-curricular endeavours such as student unions, student clubs, and student representation.
 
-**Who?** The intended users are leaders in labour unions, but may be useful to non-unionized workers and the general public more broadly.
+**Who?** The intended users are student leaders in co-curricular activities, but may be useful beyond this context.
 
-**Why?** The purpose of using these resources are to support labour responsibilities ranging from union governance, meeting documentation and reflection activities for worker representatives.
+**Why?** The purpose of using these resources are to support student co-curricular initiatives ranging from student union/club governance to reflection activities for student representatives.
 
 **How?** Resources on this repository are openly accessible. The expectation is that, should improvements be made, that they be openly shared in a similar manner (see details below).
 
@@ -16,7 +16,7 @@ Welcome to the wiki for Ben Johnson’s Open Co-Curricular Practices repository!
 **Passive Use**
 1. Check the preview of any given resource to determine if useful for your task(s).
 2. Read the explanation of the resource in the relevant Wiki subpage for additional information.
-3. Use the resource (i.e., download or copy text) in accordance with the designated copyright license or Fair Dealing/Fair Use.
+3. Use the resource (i.e., download or copy text) in accordance with the designated copyright license or [Fair Dealing](https://library.nscad.ca/copyrightpages/fairdealing)/[Fair Use](https://ogc.harvard.edu/pages/copyright-and-fair-use).
 
 **Active Use**
 1. Use the resource as described above.
