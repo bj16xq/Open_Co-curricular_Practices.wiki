@@ -2,16 +2,18 @@ Welcome to the wiki for Ben Johnson’s Open Co-Curricular Practices repository!
 
 ## About
 
-**What?** This repository features reusable resources for co-curricular endeavours such as student unions, student clubs, and student representation.
+**What?** This repository features reusable resources (OCP and OCR) for co-curricular activities such as student unions, student clubs, and student representation.
 
-**Who?** The intended users are student leaders in co-curricular activities, but may be useful beyond this context.
+**Who?** The intended users are leaders/organizers of co-curricular activities, whether students or staff. However, reuse/remixing is open to anyone.
 
-**Why?** The purpose of using these resources are to support student co-curricular initiatives ranging from student union/club governance to reflection activities for student representatives.
+**Why?** The purpose of these resources are to support inclusion, collaboration, and innovation in co-curricular activities. Users of these resources may also make their own adjustments that can be openly shared, which enables a cycle of constant improvement that benefits others.
 
 **How?** Resources on this repository are openly accessible. The expectation is that, should improvements be made, that they be openly shared in a similar manner (see details below).
 
 
-## Overall Process
+## Overview of OCP Engagement Process
+
+As analysed by [OCP research](https://osf.io/63zq8/), the process of engaging in OCP is inspired by David Wiley’s 5 Rs of open content. Read a definition of Wiley’s 5 Rs [at this link](https://opencontent.org/definition/).
 
 **Passive Use**
 1. Check the preview of any given resource to determine if useful for your task(s).
