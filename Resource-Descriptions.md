@@ -7,8 +7,8 @@ This page explains the following details of each resource:
 Everything here has the open license **CC-BY 4.0**. Additional details can be found within the resources themselves.
 
 ### Main Sections:
-[Student Representative Resources](https://github.com/bj16xq/Open_Co-curricular_Practices/wiki/Resource-Descriptions/_edit#student-representative-resources) \
-[Student Union Resources](https://github.com/bj16xq/Open_Co-curricular_Practices/wiki/Resource-Descriptions/_edit#student-union-resources) 
+[Student Representative Resources](https://github.com/bj16xq/Open_Co-curricular_Practices/wiki/Resource-Descriptions#student-representative-resources) \
+[Student Union Resources](https://github.com/bj16xq/Open_Co-curricular_Practices/wiki/Resource-Descriptions#student-representative-resources) 
 
 
 # Student Representative Resources
